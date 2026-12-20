@@ -15,8 +15,28 @@ model = nn.Sequential( #model that depends on the order of layers rather than th
 #how many parameters are there in the model?
 # 16x32 +32 + 32x16 + 16 = 512 + 32 + 512 + 16 = 1072 parameters
 
-#generating the input 
-x = torch.randn(1, 16)
+# input 
+vocabulary = {
+    "I": 0,
+    "love": 1,
+    "machine": 2,
+    "learning": 3
+}
+
+# converting input into token IDs
+tokens = torch.tensor([[0, 1, 2, 3]])
+
+# embedding layer
+embedding = nn.Embedding(
+    num_embeddings=4,  # Number of unique tokens
+    embedding_dim=16   # Number of features per token
+)
+
+# Convert token IDs into vectors
+x = embedding(tokens)
+
+print(x.shape)
+print(embedding.weight)
 
 # Extract layers
 layer1 = model[0]

@@ -8,7 +8,7 @@ mathematics behind each component.
 
 - [x] Shallow feed-forward neural network
 - [x] Manual forward propagation and verification
-- [ ] Token embeddings
+- [x] Token embeddings
 - [ ] Positional encoding
 - [ ] Self-attention (Query, Key, Value)
 - [ ] Multi-head attention

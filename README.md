@@ -9,11 +9,11 @@ mathematics behind each component.
 - [x] Shallow feed-forward neural network
 - [x] Manual forward propagation and verification
 - [x] Token embeddings
-- [ ] Positional encoding
-- [ ] Self-attention (Query, Key, Value)
-- [ ] Multi-head attention
-- [ ] Residual connections and layer normalization
-- [ ] Transformer encoder
+- [x] Positional encoding
+- [x] Self-attention (Query, Key, Value)
+- [x] Multi-head attention
+- [x] Residual connections and layer normalization
+- [x] Transformer encoder
 - [ ] Training and evaluation
 
 ## Reference
